@@ -58,6 +58,12 @@ High-level organizational capacity and efficiency view.
 ### 👥 Section 2: Who Uses What - Detailed Breakdown
 Multi-dimensional analysis of GPU consumption by team, type, workload, and cloud.
 
+### 👥 Section 2: Who Uses What - Detailed Breakdown
+- **Complete Usage Table:** Team × GPU Type × Workload Type × Cloud × GPU Hours
+- **Sankey Flow Diagram:** Visual flow from Team → GPU → Workload → Cloud
+- **GPU Hours by Team:** Stacked bar showing GPU type and workload breakdown
+- **Team × Cloud Heatmap:** Where each team's GPUs are located
+
 ### ⚡ Section 3: Capacity Consumption & Efficiency
 Team efficiency trends with drill-down by GPU type and workload.
 
